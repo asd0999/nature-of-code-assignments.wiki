@@ -1,0 +1,5 @@
+For week 2, we were working with "forces". I decided to work on last week's walker and make it move by adding a force to it. At first I could not wrap my head around it. How do I add a force to this problem? Should I add force to it? Then with some help from Dan I got the walker sketch working with a force. 
+
+I implemented the same mouse attraction in this sketch too and tried to do the levy flight like movement but this walker had a different character of its own. So instead of trying to make it something its not (such an existential thought) I figured Id rather explore what this walker can do, what it likes and/or dislikes, etc
+
+So instead of drawing this walker with a line, i used point() instead and changed the thickness of successive points with a noise function. A sin function changed the its monochromatic color (like in the previous weeks assignment). I also add an array of walkers which to me created this beautiful alien like thing which grows towards the mouse. It looks pretty sick to me. Check it out [here](https://editor.p5js.org/asd0999/full/kXGNKu_FL)
