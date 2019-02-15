@@ -2,5 +2,5 @@ Welcome to the nature-of-code-assignments wiki!
 
 Here are my assignments:
 
-Week 1 - [Vectors]()
+Week 1 - [Vectors](https://github.com/asd0999/nature-of-code-assignments/wiki/The-Random-Walker)
 Week 2 - [Forces]()
