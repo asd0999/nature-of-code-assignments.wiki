@@ -1,0 +1,9 @@
+This week had a lot of materials and directions one could take! I've always been fascinated by sin waves and the repetitive oscillating motion it produces. Also, understanding the polar coordinate system was really fascinating and just by thinking about the canvas in a different way opens up so many possibilities. 
+
+So first, I started by trying something ive always visualized in my head which is algorithmically drawing a circle using points. So [here](https://editor.p5js.org/asd0999/sketches/tIxlznq_8) is a simple sketch of that and me familiarizing myself the polar coordinate system.
+
+The rose mathematical patterns kind of inspired me and I worked along the tutorial to create the sketch. While playing around with the values, I realized that the changing increment value of theta creates interesting abstractions of the rose patterns. So i added a third slider for the theta value. The sketch is [here](https://editor.p5js.org/asd0999/sketches/Ypqe5RQfP)
+
+Then I tried the Blobby example and created this blob like thing but i used a value of theta (as i discovered above) that made the blob angular to created this geometric vortex like thing. I also implemented a strobe-like-lighting-effect using a trigonometric function. The sketch is [here](https://editor.p5js.org/asd0999/full/anulMNiBz)
+
+I was enjoying playing around with the trigonometric functions and saw Jaspers homework where he used more than just x and y variables to create this awesome ellipse pattern. That gave me some ideas, so i experimented with more variables and creating patterns with lines. once a i had a satisfactory pattern i worked around on the stroke and strokeWeight to create the illusion of distance and 3D. I added the stars for extra effect. This one i call [lost in space](https://editor.p5js.org/asd0999/full/6Chq_qe6_)
