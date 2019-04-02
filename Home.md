@@ -12,4 +12,4 @@ Week 4 - [Particle system](https://github.com/asd0999/nature-of-code-assignments
 
 Week 7 - [Simulation project](https://github.com/asd0999/nature-of-code-assignments/wiki/Simulation-project)
 
-Week 8 - [Genetic Algorithm]()
+Week 8 - [Genetic Algorithm](https://github.com/asd0999/nature-of-code-assignments/wiki/Genetic-Algorithm)
